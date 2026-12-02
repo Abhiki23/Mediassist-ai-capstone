@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+data/vector_store/
+data/uploads/
+data/users.db
+eval_results.json
